@@ -1,0 +1,88 @@
+# Environment variables
+.env
+.env.local
+.env.production
+
+# AWS credentials
+.aws/
+aws-credentials.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Data files (add your specific data patterns)
+data/input/*.pdf
+data/output/
+data/results/
+*.csv
+*.json
+*.xlsx
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# Model outputs and caches
+models/
+cache/
+.cache/
+
+# Test outputs
+test_results/
+benchmark_results_*.csv
+rag_results_*.json
+result_*.json
+test_summary_*.json
+sugar_factory_test_*.csv
+
+# OCR outputs
+ocr_output/
